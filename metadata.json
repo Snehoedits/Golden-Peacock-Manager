@@ -1,0 +1,6 @@
+{
+  "name": "Golden Peacock Review Manager",
+  "description": "Professional Google Review Automation & Management Dashboard for Golden Peacock Guest Inn, New Digha",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
